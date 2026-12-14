@@ -2,7 +2,12 @@
 
 # Fork
 
-This fork contains scripts for different platforms, currently only xbox360
+This fork contains scripts for different platforms, currently only xbox360  
+
+## Scripts
+
+* **Xbox360** - (here)[compile-xbox360.sh]
+    * Tested on a Trinity, using badupdate
 
 The original README continutes below
 
