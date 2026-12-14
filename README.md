@@ -1,5 +1,3 @@
-<div align="center">
-
 # Fork
 
 This fork contains scripts for different platforms, currently only xbox360  
@@ -10,6 +8,8 @@ This fork contains scripts for different platforms, currently only xbox360
     * Tested on a Trinity, using badupdate
 
 The original README continutes below
+
+<div align="center">
 
 # Pumpkin
 
