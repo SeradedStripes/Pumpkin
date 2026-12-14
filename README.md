@@ -1,5 +1,11 @@
 <div align="center">
 
+# Fork
+
+This fork contains scripts for different platforms, currently only xbox360
+
+The original README continutes below
+
 # Pumpkin
 
 [![CI](https://github.com/Pumpkin-MC/Pumpkin/actions/workflows/rust.yml/badge.svg)](https://github.com/Pumpkin-MC/Pumpkin/actions/workflows/rust.yml)
